@@ -18,7 +18,7 @@ A Unity-based virtual gallery project designed for immersive 3D exploration and 
 
 ## Demo Video
 
--in screenshot folder
+(https://drive.google.com/file/d/1F_OKOKV-ly6Szfbpk41V3sh0hwkPMZx8/view?usp=sharing)
 
 ## Screenshots
 
